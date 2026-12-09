@@ -2,14 +2,26 @@
 <html>
 	<head>
 		<title>
-			Categorize and Count Words by Length
+			count of words
 		</title>
 	</head>
 	
 	<body>
-	
+		<p>Categorize and Count Words by Length</p>
+		<p id="count">  </p>
 		<script>
-	
+			const arr = ["kashishJain" , "Jain" , "Saloni" , "Mukteshkorde" ,"Sarthak", "hello", "MGMuniversity"];
+			
+			let text = "";
+			arr.forEach(Categorize);
+			document.getElementById('count').innerHTML = text;
+			
+			function Categorize(value){
+			
+				text += value + "<br>"; 
+				
+			}
+			
 		</script>
 	</body>
 </html>
