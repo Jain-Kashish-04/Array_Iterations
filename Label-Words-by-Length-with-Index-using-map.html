@@ -2,15 +2,44 @@
 <html>
 	<head>
 		<title>
-			Label Words by Length with Index using map 
+			Label Words by Length with Index
 		</title>
 	</head>
 	
 	<body>
-	
-		<script>
-	
+		<p>	Label Words by Length with Index using map </p>
 		
+		<script>
+			let words = ["kashishJain" , "Jain" , "Saloni" , "Mukteshkorde" , "Sarthak" , "hello" , "MGMuniversity" , "world" , "VersatileTechnology"];
+			
+			let short = [];
+			let medium = [] ; 
+			let long = [];
+			
+			document.write(words);
+			document.write("<br> <br>");
+			
+			words.map(function(word){
+			
+				if(word.length >= 1 && word.length <= 4){
+					short.push(word);
+				}
+				else if(word.length >= 5 && word.length <= 7){
+					medium.push(word);
+				}
+				else{
+					long.push(word);
+				}
+			
+			});
+			document.write("The short word count : " + short.length + "<br>");
+			document.write("short words : " + short + "<br><br>");
+			
+			document.write("The medium word count : " + medium.length + "<br>");
+			document.write("medium words : "+ medium + "<br><br>");
+			
+			document.write("The long word count : " + long.length + "<br>");
+			document.write("long words :" + long + "<br><br>");
 		</script>
 	</body>
 </html>
