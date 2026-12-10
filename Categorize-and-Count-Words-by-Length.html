@@ -1,4 +1,4 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html>
 	<head>
 		<title>
@@ -8,20 +8,30 @@
 	
 	<body>
 		<p>Categorize and Count Words by Length</p>
-		<p id="count">  </p>
+		
 		<script>
-			const arr = ["kashishJain" , "Jain" , "Saloni" , "Mukteshkorde" ,"Sarthak", "hello", "MGMuniversity"];
+			let words = ["kashishJain","Jain","Saloni","Mukteshkorde","Sarthak","hello","MGMuniversity","world","VersatileTechnology"];
 			
-			let text = "";
-			arr.forEach(Categorize);
-			document.getElementById('count').innerHTML = text;
+			let short = 0 ;
+			let medium = 0 ; 
+			let long = 0 ;
 			
-			function Categorize(value){
+			words.forEach(function (word){
 			
-				text += value + "<br>"; 
-				
-			}
+				if(word.length>=1 && word.length <= 4){
+					short++;
+				}
+				else if(word.length >= 5 && word.length <= 7){
+					medium ++;
+				}
+				else{
+					long++;
+				}
 			
+			});
+			document.write("short words : " + short + "<br>");
+			document.write("medium words : "+ medium + "<br>");
+			document.write("long words :" + long + "<br>");
 		</script>
 	</body>
 </html>
