@@ -10,28 +10,36 @@
 		<p>Categorize and Count Words by Length</p>
 		
 		<script>
-			let words = ["kashishJain","Jain","Saloni","Mukteshkorde","Sarthak","hello","MGMuniversity","world","VersatileTechnology"];
+			let words = ["kashishJain" , "Jain" , "Saloni" , "Mukteshkorde" , "Sarthak" , "hello" , "MGMuniversity" , "world" , "VersatileTechnology"];
 			
-			let short = 0 ;
-			let medium = 0 ; 
-			let long = 0 ;
+			let short = [];
+			let medium = [] ; 
+			let long = [];
 			
-			words.forEach(function (word){
+			document.write(words);
+			document.write("<br> <br>");
 			
-				if(word.length>=1 && word.length <= 4){
-					short++;
+			words.forEach(function(word){
+			
+				if(word.length >= 1 && word.length <= 4){
+					short.push(word);
 				}
 				else if(word.length >= 5 && word.length <= 7){
-					medium ++;
+					medium.push(word);
 				}
 				else{
-					long++;
+					long.push(word);
 				}
 			
 			});
-			document.write("short words : " + short + "<br>");
-			document.write("medium words : "+ medium + "<br>");
-			document.write("long words :" + long + "<br>");
+			document.write("The short word count : " + short.length + "<br>");
+			document.write("short words : " + short + "<br><br>");
+			
+			document.write("The medium word count : " + medium.length + "<br>");
+			document.write("medium words : "+ medium + "<br><br>");
+			
+			document.write("The long word count : " + long.length + "<br>");
+			document.write("long words :" + long + "<br><br>");
 		</script>
 	</body>
 </html>
