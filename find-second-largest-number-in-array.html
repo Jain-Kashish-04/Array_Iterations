@@ -9,7 +9,7 @@
 	<body>
 		<p>find second largest number in array using array iteration methods </p>
 		
-		<input type ="number" placeholder = "Enter a Numbers" id="num" style="width:350px; height :30px; border:2px solid black">
+		<input type ="text" placeholder = "Enter a Numbers" id="num" style="width:350px; height :30px; border:2px solid black">
 		<button onclick="Find()" style="height:40px; border:2px solid black" >
 			click to see
 		</button>
@@ -17,19 +17,19 @@
 		<script>
 			function Find(){
 			
-				const arr = document.getElementById('num').value.split(",").map(Number);
+				   let arr = document.getElementById("num").value.split(",").map(Number);
 				
 					let largest = arr[0];
 					let second = -Infinity ;
 				
-					arr.forEach(function (value){
+					arr.forEach(function(value){
 					
 						if(value > largest){
-							
+							second = largest ;
+							largest = value ;
 						
-						}else{
-						
-						
+						}else if(value > second && value != largest){
+							second = value ;
 						}
 					});
 					
