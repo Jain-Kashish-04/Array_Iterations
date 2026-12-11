@@ -13,7 +13,7 @@
 		<button onclick="Find()" style="height:40px; border:2px solid black" >
 			click to see
 		</button>
-		
+		<p id="result">  </p>
 		<script>
 			function Find(){
 			
@@ -24,17 +24,21 @@
 				
 					arr.forEach(function (value){
 					
-						if(){
-						
+						if(value > largest){
+							
 						
 						}else{
 						
 						
-						
 						}
-					
 					});
-				
+					
+					if(second == -Infinity){
+						document.getElementById("result").innerHTML = "Second largest is not found";
+					}
+					else{
+						document.getElementById("result").innerHTML = "Second largest number is :" + second ;
+					}
 			}
 	
 		</script>
