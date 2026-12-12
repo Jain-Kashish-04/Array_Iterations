@@ -20,28 +20,20 @@
 			
 				   let arr = document.getElementById("num").value.split(",").map(Number);
 				
-					let largest = arr[0];
-					let second = -Infinity ;
-				
-					arr.forEach(function(value){
-					
-						if(value < largest){
-							second = largest ;
-							largest = value ;
-						
-						}else if(value < second && value != largest){
-							second = value ;
-						}
-					});
-					
-					if(second == -Infinity){
-						document.getElementById("result").innerHTML = "Second largest is not found";
-					}
-					else{
-						document.getElementById("result").innerHTML = "Second largest number is :" + second ;
+				   let second = "";
+				   
+					if(arr.length < 2){
+						document.getElementById('result').innerHTML = "second last is not found";
+					}else{
+
+						arr.forEach(function(value , index){
+							if(index == arr.length-2){
+								second = value;
+							}
+						});
+						document.getElementById("result").innerHTML = "Second last element is : " + second;
 					}
 			}
-		
 		</script>
 	</body>
 
