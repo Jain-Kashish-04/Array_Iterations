@@ -16,7 +16,31 @@
 		<p id="result">  </p>
 		
 		<script>
+			function Find(){
 			
+				   let arr = document.getElementById("num").value.split(",").map(Number);
+				
+					let largest = arr[0];
+					let second = -Infinity ;
+				
+					arr.forEach(function(value){
+					
+						if(value < largest){
+							second = largest ;
+							largest = value ;
+						
+						}else if(value < second && value != largest){
+							second = value ;
+						}
+					});
+					
+					if(second == -Infinity){
+						document.getElementById("result").innerHTML = "Second largest is not found";
+					}
+					else{
+						document.getElementById("result").innerHTML = "Second largest number is :" + second ;
+					}
+			}
 		
 		</script>
 	</body>
